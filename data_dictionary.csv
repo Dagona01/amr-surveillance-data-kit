@@ -1,0 +1,19 @@
+table,field,type,required,allowed_values,description
+isolates,isolate_id,string,yes,,Unique isolate identifier (no patient names or hospital numbers)
+isolates,collection_date,date,yes,,Date specimen collected (YYYY-MM-DD)
+isolates,site,string,yes,,Facility or community site code
+isolates,specimen,category,yes,nasal_swab|blood|urine|wound|sputum|stool|water|other,Specimen type
+isolates,organism,string,yes,,Organism name as identified (for example Staphylococcus aureus)
+isolates,host_age_years,float,no,,Age in years (0 to 120)
+isolates,host_sex,category,no,F|M|U,Sex: F female; M male; U unknown
+isolates,id_method,category,no,biochemical|maldi_tof|pcr|wgs|automated|other,Method used to identify the organism
+isolates,notes,string,no,,Free text; do not enter personal identifiers
+ast_results,isolate_id,string,yes,,Must match an isolate_id in the isolates table
+ast_results,antibiotic,string,yes,,Antibiotic name (use one consistent naming list)
+ast_results,ast_method,category,yes,disc_diffusion|broth_microdilution|etest|automated|other,Susceptibility testing method
+ast_results,zone_diameter_mm,float,no,,Zone diameter in mm (0 to 60) for disc diffusion
+ast_results,mic_mg_per_l,float,no,,MIC in mg/L (above 0) for MIC methods
+ast_results,interpretation,category,yes,S|I|R|SDD|NS,Interpretation: S susceptible; I intermediate; R resistant; SDD susceptible dose-dependent; NS non-susceptible
+ast_results,standard,category,yes,CLSI|EUCAST,Breakpoint standard used
+ast_results,standard_version,string,yes,,Edition or year of the breakpoint tables (for example 2024)
+ast_results,test_date,date,no,,Date test read (YYYY-MM-DD)

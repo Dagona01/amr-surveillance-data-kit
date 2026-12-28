@@ -1,0 +1,5 @@
+isolate_id,antibiotic,ast_method,zone_diameter_mm,mic_mg_per_l,interpretation,standard,standard_version,test_date
+EX-0001,cefoxitin,disc_diffusion,26,,S,CLSI,2024,2026-03-04
+EX-0001,erythromycin,disc_diffusion,12,,R,CLSI,2024,2026-03-04
+EX-0002,cefoxitin,disc_diffusion,19,,R,CLSI,2024,2026-03-07
+EX-0003,ciprofloxacin,broth_microdilution,,0.25,S,EUCAST,2024,2026-03-11

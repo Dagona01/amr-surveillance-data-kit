@@ -1,0 +1,4 @@
+isolate_id,collection_date,site,specimen,organism,host_age_years,host_sex,id_method,notes
+EX-0001,2026-03-02,SITE01,nasal_swab,Staphylococcus aureus,34,F,biochemical,Synthetic example row
+EX-0002,2026-03-05,SITE01,nasal_swab,Staphylococcus aureus,27,M,pcr,Synthetic example row
+EX-0003,2026-03-09,SITE02,wound,Escherichia coli,51,U,automated,Synthetic example row
