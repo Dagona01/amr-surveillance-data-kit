@@ -1,4 +1,5 @@
 # amr-surveillance-data-kit
+[![tests](https://github.com/Dagona01/amr-surveillance-data-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/Dagona01/amr-surveillance-data-kit/actions/workflows/tests.yml)
 
 An open data dictionary, CSV templates and a validator for small antimicrobial resistance (AMR) surveillance and research projects, written for settings where a full surveillance system is not yet in place (for example a single hospital, a university laboratory or a community study).
 
